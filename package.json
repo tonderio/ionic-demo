@@ -12,6 +12,10 @@
     "lint": "ng lint"
   },
   "private": true,
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0",
+    "npm": ">=11.0.0"
+  },
   "dependencies": {
     "@angular/animations": "^22.1.4",
     "@angular/common": "^22.1.4",
@@ -31,8 +35,8 @@
     "@ionic/angular": "^9.0.1",
     "@ngx-translate/core": "^15.0.0",
     "@ngx-translate/http-loader": "^8.0.0",
-    "@tonder.io/ionic-full-sdk": "1.0.1",
-    "@tonder.io/ionic-lite-sdk": "1.0.1",
+    "@tonder.io/ionic-full-sdk": "1.1.0",
+    "@tonder.io/ionic-lite-sdk": "1.1.0",
     "ionicons": "^7.0.0",
     "rxjs": "~7.8.0",
     "zone.js": "~0.15.1"
